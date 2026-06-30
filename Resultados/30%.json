@@ -1,0 +1,790 @@
+{
+  "timestamp": "2026-06-30T19:02:06.020Z",
+  "tempo_simulacao_segundos": 490,
+  "configuracao": {
+    "chance_falha": 0.0001,
+    "chance_defeito": 0.01,
+    "multiplicador_desgaste": 1,
+    "manutencao_auto_desgaste": true,
+    "manutencao_auto_tempo": false,
+    "limite_manutencao_auto": 30
+  },
+  "indicadores_globais": {
+    "oee_percent": 46.3,
+    "disponibilidade_percent": 93.57,
+    "performance_percent": 53.98,
+    "qualidade_percent": 91.67,
+    "throughput_un_min": 12.12,
+    "takt_time_segundos": 4.95,
+    "total_produzido": 99,
+    "total_defeitos": 9
+  },
+  "estacoes": [
+    {
+      "id": 1,
+      "tipo": "mixing",
+      "nome": "Mistura",
+      "ciclo_padrao_ms": 2500,
+      "ciclo_ajustado_ms": 2500,
+      "status": "running",
+      "bloqueado": false,
+      "motivo_bloqueio": "",
+      "pecas_processadas": 112,
+      "pecas_boas": 112,
+      "pecas_rejeitadas": 0,
+      "desgaste_percent": 20,
+      "temperatura_celsius": 65,
+      "tempo_total_parado_ms": 41215,
+      "consumo_total_kwh": 0.781,
+      "potencia_atual_kw": 6.6,
+      "custo_energia_rs": 0.59,
+      "custo_manutencao_rs": 2200,
+      "custo_descarte_rs": 0,
+      "custo_inatividade_rs": 8.24,
+      "custo_total_rs": 2208.83,
+      "total_manutencoes_preventivas": 2,
+      "total_manutencoes_corretivas": 1,
+      "metricas_oee": {
+        "oee_percent": 52.32,
+        "disponibilidade_percent": 91.59,
+        "performance_percent": 57.13,
+        "qualidade_percent": 100
+      },
+      "historico_falhas": [
+        {
+          "mensagem": "Falha corrigida",
+          "duracao_segundos": 29
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tipo": "molding",
+      "nome": "Modelagem",
+      "ciclo_padrao_ms": 2500,
+      "ciclo_ajustado_ms": 2500,
+      "status": "running",
+      "bloqueado": false,
+      "motivo_bloqueio": "",
+      "pecas_processadas": 111,
+      "pecas_boas": 108,
+      "pecas_rejeitadas": 3,
+      "desgaste_percent": 24,
+      "temperatura_celsius": 80,
+      "tempo_total_parado_ms": 12084,
+      "consumo_total_kwh": 0.486,
+      "potencia_atual_kw": 4,
+      "custo_energia_rs": 0.36,
+      "custo_manutencao_rs": 700,
+      "custo_descarte_rs": 15,
+      "custo_inatividade_rs": 2.42,
+      "custo_total_rs": 717.78,
+      "total_manutencoes_preventivas": 2,
+      "total_manutencoes_corretivas": 0,
+      "metricas_oee": {
+        "oee_percent": 53.73,
+        "disponibilidade_percent": 97.53,
+        "performance_percent": 56.62,
+        "qualidade_percent": 97.3
+      },
+      "historico_falhas": []
+    },
+    {
+      "id": 3,
+      "tipo": "oven",
+      "nome": "Forno",
+      "ciclo_padrao_ms": 2500,
+      "ciclo_ajustado_ms": 2500,
+      "status": "idle",
+      "bloqueado": false,
+      "motivo_bloqueio": "",
+      "pecas_processadas": 108,
+      "pecas_boas": 104,
+      "pecas_rejeitadas": 4,
+      "desgaste_percent": 21,
+      "temperatura_celsius": 178,
+      "forno_aquecendo": false,
+      "tempo_total_parado_ms": 12138,
+      "consumo_total_kwh": 2.728,
+      "potencia_atual_kw": 21.8,
+      "custo_energia_rs": 2.05,
+      "custo_manutencao_rs": 700,
+      "custo_descarte_rs": 20,
+      "custo_inatividade_rs": 2.43,
+      "custo_total_rs": 724.48,
+      "total_manutencoes_preventivas": 2,
+      "total_manutencoes_corretivas": 0,
+      "metricas_oee": {
+        "oee_percent": 51.73,
+        "disponibilidade_percent": 97.52,
+        "performance_percent": 55.09,
+        "qualidade_percent": 96.3
+      },
+      "historico_falhas": []
+    },
+    {
+      "id": 4,
+      "tipo": "cooling",
+      "nome": "Resfriamento",
+      "ciclo_padrao_ms": 2500,
+      "ciclo_ajustado_ms": 2500,
+      "status": "running",
+      "bloqueado": false,
+      "motivo_bloqueio": "",
+      "pecas_processadas": 103,
+      "pecas_boas": 102,
+      "pecas_rejeitadas": 1,
+      "desgaste_percent": 17,
+      "temperatura_celsius": 25.4,
+      "tempo_total_parado_ms": 12245,
+      "consumo_total_kwh": 1.799,
+      "potencia_atual_kw": 14,
+      "custo_energia_rs": 1.35,
+      "custo_manutencao_rs": 700,
+      "custo_descarte_rs": 5,
+      "custo_inatividade_rs": 2.45,
+      "custo_total_rs": 708.8,
+      "total_manutencoes_preventivas": 2,
+      "total_manutencoes_corretivas": 0,
+      "metricas_oee": {
+        "oee_percent": 50.73,
+        "disponibilidade_percent": 97.5,
+        "performance_percent": 52.54,
+        "qualidade_percent": 99.03
+      },
+      "historico_falhas": []
+    },
+    {
+      "id": 5,
+      "tipo": "packaging",
+      "nome": "Embalagem",
+      "ciclo_padrao_ms": 2500,
+      "ciclo_ajustado_ms": 2500,
+      "status": "running",
+      "bloqueado": false,
+      "motivo_bloqueio": "",
+      "pecas_processadas": 101,
+      "pecas_boas": 101,
+      "pecas_rejeitadas": 0,
+      "desgaste_percent": 12,
+      "temperatura_celsius": 41.9,
+      "tempo_total_parado_ms": 61008,
+      "consumo_total_kwh": 0.382,
+      "potencia_atual_kw": 3.1,
+      "custo_energia_rs": 0.29,
+      "custo_manutencao_rs": 2200,
+      "custo_descarte_rs": 0,
+      "custo_inatividade_rs": 12.2,
+      "custo_total_rs": 2212.49,
+      "total_manutencoes_preventivas": 2,
+      "total_manutencoes_corretivas": 1,
+      "metricas_oee": {
+        "oee_percent": 45.1,
+        "disponibilidade_percent": 87.55,
+        "performance_percent": 51.52,
+        "qualidade_percent": 100
+      },
+      "historico_falhas": [
+        {
+          "mensagem": "Falha corrigida",
+          "duracao_segundos": 49
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tipo": "palletizing",
+      "nome": "Paletização",
+      "ciclo_padrao_ms": 2500,
+      "ciclo_ajustado_ms": 2500,
+      "status": "running",
+      "bloqueado": false,
+      "motivo_bloqueio": "",
+      "pecas_processadas": 100,
+      "pecas_boas": 99,
+      "pecas_rejeitadas": 1,
+      "desgaste_percent": 12,
+      "temperatura_celsius": 47.9,
+      "tempo_total_parado_ms": 50418,
+      "consumo_total_kwh": 0.552,
+      "potencia_atual_kw": 4.5,
+      "custo_energia_rs": 0.41,
+      "custo_manutencao_rs": 3700,
+      "custo_descarte_rs": 5,
+      "custo_inatividade_rs": 10.08,
+      "custo_total_rs": 3715.49,
+      "total_manutencoes_preventivas": 2,
+      "total_manutencoes_corretivas": 2,
+      "metricas_oee": {
+        "oee_percent": 45.3,
+        "disponibilidade_percent": 89.71,
+        "performance_percent": 51.01,
+        "qualidade_percent": 99
+      },
+      "historico_falhas": [
+        {
+          "mensagem": "Falha corrigida",
+          "duracao_segundos": 7
+        },
+        {
+          "mensagem": "Falha corrigida",
+          "duracao_segundos": 32
+        }
+      ]
+    }
+  ],
+  "eventos": [
+    {
+      "id": "evt-69",
+      "estacao": "mixing",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:02:00.819Z",
+      "elapsed_ms": 477795,
+      "mensagem": "Manutenção em atraso"
+    },
+    {
+      "id": "evt-68",
+      "estacao": "mixing",
+      "tipo": "fault_end",
+      "timestamp_abs": "2026-06-30T19:01:57.481Z",
+      "elapsed_ms": 464805,
+      "mensagem": "Falha corrigida"
+    },
+    {
+      "id": "evt-67",
+      "estacao": "molding",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:55.098Z",
+      "elapsed_ms": 455334,
+      "mensagem": "Manutenção em atraso"
+    },
+    {
+      "id": "evt-66",
+      "estacao": "mixing",
+      "tipo": "fault_start",
+      "timestamp_abs": "2026-06-30T19:01:50.176Z",
+      "elapsed_ms": 435674,
+      "mensagem": "Sensor de nível com falha"
+    },
+    {
+      "id": "evt-65",
+      "estacao": "cooling",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:48.864Z",
+      "elapsed_ms": 430445,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-64",
+      "estacao": "cooling",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:48.830Z",
+      "elapsed_ms": 430285,
+      "mensagem": "Buffer da próxima estação cheio"
+    },
+    {
+      "id": "evt-63",
+      "estacao": "palletizing",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:48.588Z",
+      "elapsed_ms": 429192,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-62",
+      "estacao": "cooling",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:48.218Z",
+      "elapsed_ms": 427938,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-61",
+      "estacao": "cooling",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:48.122Z",
+      "elapsed_ms": 427511,
+      "mensagem": "Buffer da próxima estação cheio"
+    },
+    {
+      "id": "evt-60",
+      "estacao": "cooling",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:47.605Z",
+      "elapsed_ms": 425324,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-59",
+      "estacao": "cooling",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:47.501Z",
+      "elapsed_ms": 424924,
+      "mensagem": "Buffer da próxima estação cheio"
+    },
+    {
+      "id": "evt-58",
+      "estacao": "cooling",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:46.870Z",
+      "elapsed_ms": 422523,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-57",
+      "estacao": "cooling",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:46.819Z",
+      "elapsed_ms": 422310,
+      "mensagem": "Buffer da próxima estação cheio"
+    },
+    {
+      "id": "evt-56",
+      "estacao": "cooling",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:46.211Z",
+      "elapsed_ms": 419909,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-55",
+      "estacao": "cooling",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:45.984Z",
+      "elapsed_ms": 419002,
+      "mensagem": "Buffer da próxima estação cheio"
+    },
+    {
+      "id": "evt-54",
+      "estacao": "packaging",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:45.598Z",
+      "elapsed_ms": 417321,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-53",
+      "estacao": "palletizing",
+      "tipo": "fault_end",
+      "timestamp_abs": "2026-06-30T19:01:40.815Z",
+      "elapsed_ms": 398435,
+      "mensagem": "Falha corrigida"
+    },
+    {
+      "id": "evt-52",
+      "estacao": "packaging",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:40.815Z",
+      "elapsed_ms": 398435,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-51",
+      "estacao": "cooling",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:40.815Z",
+      "elapsed_ms": 398435,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-50",
+      "estacao": "oven",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:40.815Z",
+      "elapsed_ms": 398435,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-49",
+      "estacao": "molding",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:40.815Z",
+      "elapsed_ms": 398435,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-48",
+      "estacao": "mixing",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:40.815Z",
+      "elapsed_ms": 398435,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-47",
+      "estacao": "molding",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:35.693Z",
+      "elapsed_ms": 377975,
+      "mensagem": "Estação Forno em falha"
+    },
+    {
+      "id": "evt-46",
+      "estacao": "mixing",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:35.693Z",
+      "elapsed_ms": 377975,
+      "mensagem": "Estação Modelagem em falha"
+    },
+    {
+      "id": "evt-45",
+      "estacao": "oven",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:35.628Z",
+      "elapsed_ms": 377708,
+      "mensagem": "Buffer da próxima estação cheio"
+    },
+    {
+      "id": "evt-44",
+      "estacao": "cooling",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:35.203Z",
+      "elapsed_ms": 376000,
+      "mensagem": "Estação Embalagem em falha"
+    },
+    {
+      "id": "evt-43",
+      "estacao": "cooling",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:34.501Z",
+      "elapsed_ms": 373066,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-42",
+      "estacao": "packaging",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:32.953Z",
+      "elapsed_ms": 367010,
+      "mensagem": "Estação Paletização em falha"
+    },
+    {
+      "id": "evt-41",
+      "estacao": "palletizing",
+      "tipo": "fault_start",
+      "timestamp_abs": "2026-06-30T19:01:32.913Z",
+      "elapsed_ms": 366850,
+      "mensagem": "Fim de curso desregulado"
+    },
+    {
+      "id": "evt-40",
+      "estacao": "oven",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:28.410Z",
+      "elapsed_ms": 348710,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-39",
+      "estacao": "mixing",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:24.771Z",
+      "elapsed_ms": 334305,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-38",
+      "estacao": "molding",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:23.584Z",
+      "elapsed_ms": 329530,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-37",
+      "estacao": "oven",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:22.275Z",
+      "elapsed_ms": 324275,
+      "mensagem": "Manutenção em atraso"
+    },
+    {
+      "id": "evt-36",
+      "estacao": "packaging",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:21.810Z",
+      "elapsed_ms": 322568,
+      "mensagem": "Manutenção em atraso"
+    },
+    {
+      "id": "evt-35",
+      "estacao": "mixing",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:21.737Z",
+      "elapsed_ms": 322248,
+      "mensagem": "Manutenção em atraso"
+    },
+    {
+      "id": "evt-34",
+      "estacao": "palletizing",
+      "tipo": "fault_end",
+      "timestamp_abs": "2026-06-30T19:01:21.317Z",
+      "elapsed_ms": 320460,
+      "mensagem": "Falha corrigida"
+    },
+    {
+      "id": "evt-33",
+      "estacao": "packaging",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:21.317Z",
+      "elapsed_ms": 320460,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-32",
+      "estacao": "cooling",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:21.317Z",
+      "elapsed_ms": 320460,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-31",
+      "estacao": "oven",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:21.317Z",
+      "elapsed_ms": 320460,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-30",
+      "estacao": "molding",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:21.317Z",
+      "elapsed_ms": 320460,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-29",
+      "estacao": "mixing",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:21.317Z",
+      "elapsed_ms": 320460,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-28",
+      "estacao": "molding",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:21.130Z",
+      "elapsed_ms": 319873,
+      "mensagem": "Estação Forno em falha"
+    },
+    {
+      "id": "evt-27",
+      "estacao": "mixing",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:21.130Z",
+      "elapsed_ms": 319873,
+      "mensagem": "Estação Modelagem em falha"
+    },
+    {
+      "id": "evt-26",
+      "estacao": "cooling",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:20.461Z",
+      "elapsed_ms": 317152,
+      "mensagem": "Estação Embalagem em falha"
+    },
+    {
+      "id": "evt-25",
+      "estacao": "oven",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:20.461Z",
+      "elapsed_ms": 317152,
+      "mensagem": "Estação Resfriamento em falha"
+    },
+    {
+      "id": "evt-24",
+      "estacao": "packaging",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:01:19.737Z",
+      "elapsed_ms": 314271,
+      "mensagem": "Estação Paletização em falha"
+    },
+    {
+      "id": "evt-23",
+      "estacao": "palletizing",
+      "tipo": "fault_start",
+      "timestamp_abs": "2026-06-30T19:01:19.620Z",
+      "elapsed_ms": 313844,
+      "mensagem": "Garra do robô sem pressão"
+    },
+    {
+      "id": "evt-22",
+      "estacao": "cooling",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:18.095Z",
+      "elapsed_ms": 307789,
+      "mensagem": "Manutenção em atraso"
+    },
+    {
+      "id": "evt-21",
+      "estacao": "palletizing",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:17.502Z",
+      "elapsed_ms": 305388,
+      "mensagem": "Manutenção em atraso"
+    },
+    {
+      "id": "evt-20",
+      "estacao": "molding",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:01:12.553Z",
+      "elapsed_ms": 285648,
+      "mensagem": "Manutenção em atraso"
+    },
+    {
+      "id": "evt-19",
+      "estacao": "packaging",
+      "tipo": "fault_end",
+      "timestamp_abs": "2026-06-30T19:01:00.717Z",
+      "elapsed_ms": 238323,
+      "mensagem": "Falha corrigida"
+    },
+    {
+      "id": "evt-18",
+      "estacao": "cooling",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:00.717Z",
+      "elapsed_ms": 238323,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-17",
+      "estacao": "oven",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:00.717Z",
+      "elapsed_ms": 238323,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-16",
+      "estacao": "molding",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:00.717Z",
+      "elapsed_ms": 238323,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-15",
+      "estacao": "mixing",
+      "tipo": "blocked_end",
+      "timestamp_abs": "2026-06-30T19:01:00.717Z",
+      "elapsed_ms": 238323,
+      "mensagem": "Bloqueio resolvido"
+    },
+    {
+      "id": "evt-14",
+      "estacao": "molding",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:00:49.822Z",
+      "elapsed_ms": 194788,
+      "mensagem": "Estação Forno em falha"
+    },
+    {
+      "id": "evt-13",
+      "estacao": "mixing",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:00:49.822Z",
+      "elapsed_ms": 194788,
+      "mensagem": "Estação Modelagem em falha"
+    },
+    {
+      "id": "evt-12",
+      "estacao": "oven",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:00:49.343Z",
+      "elapsed_ms": 192867,
+      "mensagem": "Estação Resfriamento em falha"
+    },
+    {
+      "id": "evt-11",
+      "estacao": "cooling",
+      "tipo": "blocked_start",
+      "timestamp_abs": "2026-06-30T19:00:48.823Z",
+      "elapsed_ms": 190732,
+      "mensagem": "Estação Embalagem em falha"
+    },
+    {
+      "id": "evt-10",
+      "estacao": "packaging",
+      "tipo": "fault_start",
+      "timestamp_abs": "2026-06-30T19:00:48.484Z",
+      "elapsed_ms": 189452,
+      "mensagem": "Filme de embalagem rompido"
+    },
+    {
+      "id": "evt-9",
+      "estacao": "packaging",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:00:44.658Z",
+      "elapsed_ms": 174167,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-8",
+      "estacao": "palletizing",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:00:42.375Z",
+      "elapsed_ms": 164990,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-7",
+      "estacao": "cooling",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:00:41.062Z",
+      "elapsed_ms": 159655,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-6",
+      "estacao": "packaging",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:00:40.991Z",
+      "elapsed_ms": 159388,
+      "mensagem": "Manutenção em atraso"
+    },
+    {
+      "id": "evt-5",
+      "estacao": "oven",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:00:40.314Z",
+      "elapsed_ms": 156774,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-4",
+      "estacao": "oven",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:00:38.280Z",
+      "elapsed_ms": 148691,
+      "mensagem": "Manutenção em atraso"
+    },
+    {
+      "id": "evt-3",
+      "estacao": "molding",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:00:37.324Z",
+      "elapsed_ms": 144849,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-2",
+      "estacao": "mixing",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:00:36.656Z",
+      "elapsed_ms": 142182,
+      "mensagem": "Manutenção automática global (Troca de Componentes)"
+    },
+    {
+      "id": "evt-1",
+      "estacao": "molding",
+      "tipo": "maintenance",
+      "timestamp_abs": "2026-06-30T19:00:35.418Z",
+      "elapsed_ms": 137220,
+      "mensagem": "Manutenção em atraso"
+    }
+  ]
+}
