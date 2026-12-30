@@ -2,6 +2,20 @@
 
 **TCC — Engenharia Mecatrônica**
 
+> 🏆 **Nota 10/10** — Trabalho de Conclusão de Curso em Engenharia Mecatrônica (UniCesumar, 2026).
+
+## Resultados do experimento
+
+Simulação por eventos discretos (passo de 100 ms) de uma linha seriada de 6 estações, com buffers finitos, desgaste mecânico, balanço térmico e curva P-F, comparando três estratégias de manutenção em 1 hora de produção simulada:
+
+| Estratégia | OEE | Disponibilidade | MTBF | Custo por peça conforme |
+| --- | --- | --- | --- | --- |
+| Corretiva | 60,9% | 72,4% | 94,7 s | R$ 13,27 |
+| Preventiva | 78,4% | 86,8% | 156,5 s | R$ 8,93 |
+| **Preditiva (curva P-F)** | **87,4%** | **94,2%** | **224,3 s** | **R$ 6,90** |
+
+A manutenção preditiva atingiu o patamar de classe mundial de OEE (≥85%) e reduziu o custo operacional total em 31,4% frente à corretiva.
+
 Sistema de supervisão, controle e monitoramento de uma linha de produção simulada, com dashboard em tempo real estilo NOC (Network Operations Center).
 
 ## Conceito
@@ -106,7 +120,3 @@ src/
 - [ ] Notificações push para falhas críticas
 - [ ] Modo manual com controle individual de cada estação
 - [ ] Integração com IoT real (ESP32/ Arduino)
-
-## Licença
-
-MIT
